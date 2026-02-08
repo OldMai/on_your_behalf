@@ -1,0 +1,8 @@
+[app]
+name = "call-me-maybe-agent"
+
+[build]
+cmd = "echo 'Using default build'"
+
+[run]
+cmd = "python main.py"

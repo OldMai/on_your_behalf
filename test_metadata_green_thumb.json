@@ -1,0 +1,12 @@
+{
+  "user_context": "Call gardening/landscaping services to inquire about monthly gardening visit availability in Santa Clara, with focus on pricing under $100 per visit and service quality.",
+  "key_questions": [
+    "Are you available to service Santa Clara area?",
+    "Do you offer monthly recurring gardening/maintenance visits?",
+    "What is your pricing per visit?"
+  ],
+  "instructions": "Budget constraint: Must be under $100 per visit. Location: Santa Clara. Timeline: Availability starting tomorrow.",
+  "conversational_approach": "Be friendly and direct about budget and timeline constraints upfront",
+  "business_name": "Green Thumb Gardening",
+  "business_type": "gardening service"
+}
